@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flower Shop</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1490750967868-88aa4486c946') center/cover no-repeat;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: bold;
+        }
+
+        .card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+        <a class="navbar-brand" href="#">🌸 Flower Shop</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+		<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="#" role="button" 
+       data-bs-toggle="dropdown">
+        Flowers
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#rose">Rose</a></li>
+        <li><a class="dropdown-item" href="#tulip">Tulip</a></li>
+        <li><a class="dropdown-item" href="#sunflower">Sunflower</a></li>
+    </ul>
+</li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div>
+        <h1>Welcome to Flower Shop</h1>
+        <p>Fresh and Beautiful Flowers for Every Occasion</p>
+        <button class="btn btn-success btn-lg">Shop Now</button>
+    </div>
+</section>
+
+<!-- Flowers Section -->
+<section id="flowers" class="container mt-5">
+    <h2 class="text-center mb-4">Our Flowers</h2>
+
+    <div class="row">
+
+        <!-- Flower 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+                <img src="https://images.pexels.com/photos/20619954/pexels-photo-20619954.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     class="card-img-top"
+     alt="Pink Rose Flower">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Rose</h5>
+                    <p class="card-text">Beautiful red roses.</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+  <div class="card shadow">
+    <img src="https://images.pexels.com/photos/6716680/pexels-photo-6716680.jpeg?auto=compress&cs=tinysrgb&w=1200"
+     class="card-img-top"
+     alt="Marigold Flower">
+    <div class="card-body text-center">
+      <h5 class="card-title">Marigold</h5>
+      <p class="card-text">Golden‑orange flowers often used in decorations and festivals.</p>
+      <button class="btn btn-success">Buy Now</button>
+    </div>
+  </div>
+</div>
+
+        <!-- Flower 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Sunflower</h5>
+                    <p class="card-text">Bright yellow sunflower.</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- About Section -->
+<section id="about" class="container-fluid bg-light mt-5 py-5">
+    <div class="container">
+        <h2 class="text-center mb-4 display-4">About Us</h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <p class="lead">
+                    We are passionate about delivering fresh and beautiful flowers 
+                    for every special moment in your life.
+                </p>
+
+                <p>
+                    Our flower shop provides high-quality roses, tulips, sunflowers,
+                    and many more varieties. Whether it's a birthday, wedding,
+                    anniversary, or any celebration, we make your moments special
+                    with our premium floral arrangements.
+                </p>
+
+                <p>
+                    Customer satisfaction is our top priority. We ensure fresh delivery,
+                    affordable pricing, and elegant packaging for every order.
+                </p>
+
+                <button class="btn btn-success mt-3">Learn More</button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container mt-5 mb-5">
+    <h2 class="text-center mb-3">Contact Us</h2>
+
+    <form>
+        <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+
+        <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+            <textarea class="form-control" placeholder="Enter your message"></textarea>
+        </div>
+
+        <div class="text-center">
+            <button class="btn btn-success">Send Message</button>
+        </div>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Flower Shop | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
